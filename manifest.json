@@ -5,7 +5,8 @@
   "description": "دریافت رمز پویا از موبایل در شبکه داخلی",
   "permissions": [
     "storage",
-    "notifications"
+    "notifications",
+    "scripting"
   ],
   "background": {
     "service_worker": "dist/background.js"
