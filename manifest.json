@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "PuyaKhan OTP Receiver",
+  "version": "1.0",
+  "description": "دریافت رمز پویا از موبایل در شبکه داخلی",
+  "permissions": [
+    "storage",
+    "notifications"
+  ],
+  "background": {
+    "service_worker": "dist/background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "تنظیمات اتصال"
+  },
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  }
+}

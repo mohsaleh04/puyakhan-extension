@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body { font-family: Tahoma, sans-serif; width: 300px; padding: 15px; background: #f8f9fa; }
+        .container { display: flex; flex-direction: column; gap: 10px; }
+        input { padding: 10px; border: 1px solid #ddd; border-radius: 5px; text-align: left; direction: ltr; }
+        button { padding: 10px; border: none; border-radius: 5px; cursor: pointer; color: white; font-weight: bold; }
+        .btn-connect { background-color: #28a745; }
+        .btn-disconnect { background-color: #dc3545; display: none; }
+        .status { font-size: 12px; color: #666; text-align: center; margin-top: 5px; }
+        .hidden { display: none; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h3 style="margin: 0; text-align: center; color: #333;">PuyaKhan Link</h3>
+        
+        <label for="ipInput" style="font-size: 12px;">IP گوشی را وارد کنید:</label>
+        <input type="text" id="ipInput" placeholder="192.168.1.5" />
+
+        <button id="connectBtn" class="btn-connect">اتصال به گوشی</button>
+        <button id="disconnectBtn" class="btn-disconnect">قطع اتصال</button>
+
+        <div id="statusText" class="status">وضعیت: قطع</div>
+    </div>
+    <script src="dist/popup.js"></script> <!-- بعد از بیلد شدن این فایل js خواهد بود -->
+</body>
+</html>
